@@ -1,0 +1,6 @@
+# Log for tests/test_sample.py::TestMath::test_square[3]
+Started: 2025-09-02 18:59:40
+
+[2025-09-02 18:59:40.194] [TEST] [INFO] Starting test tests/test_sample.py::TestMath::test_square[3]
+[2025-09-02 18:59:40.195] [TEST] [DEBUG] Calculating square for 3
+Ended: 2025-09-02 18:59:40 | Outcome: passed

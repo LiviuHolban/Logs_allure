@@ -1,0 +1,8 @@
+# Log for tests/test_sample.py::test_basic_second_fail
+Started: 2025-09-02 18:50:58
+
+[2025-09-02 18:50:58.367] [TEST] [INFO] Starting test tests/test_sample.py::test_basic_second_fail
+[2025-09-02 18:50:58.368] [TEST] [WARNING] We are about to assert something incorrect.
+[2025-09-02 18:50:58.368] [TEST] [ERROR] This demonstrates an ERROR level before assert.
+[2025-09-02 18:50:58.368] [TEST] [FAIL] This demonstrates an FAIL level log.
+Ended: 2025-09-02 18:50:58 | Outcome: passed

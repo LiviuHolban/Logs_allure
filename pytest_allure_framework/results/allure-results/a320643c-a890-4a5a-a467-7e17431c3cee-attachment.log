@@ -1,0 +1,8 @@
+# Log for tests/test_sample.py::test_basic_second_pass
+Started: 2025-09-02 18:50:41
+
+[2025-09-02 18:50:41.006] [TEST] [INFO] Starting test tests/test_sample.py::test_basic_second_pass
+[2025-09-02 18:50:41.007] [TEST] [WARNING] We are about to assert something incorrect.
+[2025-09-02 18:50:41.007] [TEST] [ERROR] This demonstrates an ERROR level before assert.
+[2025-09-02 18:50:41.007] [TEST] [CRITICAL] This demonstrates an CRITICAL level log.
+Ended: 2025-09-02 18:50:41 | Outcome: passed

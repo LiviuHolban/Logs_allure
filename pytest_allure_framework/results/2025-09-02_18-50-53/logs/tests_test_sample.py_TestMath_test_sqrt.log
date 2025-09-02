@@ -1,0 +1,6 @@
+# Log for tests/test_sample.py::TestMath::test_sqrt
+Started: 2025-09-02 18:50:58
+
+[2025-09-02 18:50:58.404] [TEST] [INFO] Starting test tests/test_sample.py::TestMath::test_sqrt
+[2025-09-02 18:50:58.405] [TEST] [INFO] Compute sqrt(16)
+Ended: 2025-09-02 18:50:58 | Outcome: passed

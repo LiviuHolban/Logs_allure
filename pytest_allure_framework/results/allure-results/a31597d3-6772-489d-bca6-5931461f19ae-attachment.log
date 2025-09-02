@@ -1,0 +1,8 @@
+# Log for tests/test_sample.py::test_basic_pass
+Started: 2025-09-02 18:50:40
+
+[2025-09-02 18:50:40.835] [TEST] [INFO] Starting test tests/test_sample.py::test_basic_pass
+[2025-09-02 18:50:40.836] [TEST] [INFO] This is an INFO log in a passing test.
+[2025-09-02 18:50:40.836] [TEST] [DEBUG] Some debug detail.
+[2025-09-02 18:50:40.836] [TEST] [TRACE] Deep trace for troubleshooting.
+Ended: 2025-09-02 18:50:40 | Outcome: passed

@@ -1,0 +1,7 @@
+# Log for tests/test_sample.py::test_basic_fail
+Started: 2025-09-02 18:59:39
+
+[2025-09-02 18:59:39.861] [TEST] [INFO] Starting test tests/test_sample.py::test_basic_fail
+[2025-09-02 18:59:39.862] [TEST] [WARNING] We are about to assert something incorrect.
+[2025-09-02 18:59:39.862] [TEST] [ERROR] This demonstrates an ERROR level before assert.
+Ended: 2025-09-02 18:59:39 | Outcome: passed

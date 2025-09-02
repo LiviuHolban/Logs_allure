@@ -1,0 +1,1 @@
+{"uuid": "cdc64dd6-dd01-47d6-8f84-0135d9b3cb55", "children": ["6144f5ba-2099-4f62-b057-8bccb956120f"], "befores": [{"name": "_class_scope_logging", "status": "passed", "start": 1756828778608, "stop": 1756828778609}], "afters": [{"name": "_class_scope_logging::0", "status": "passed", "start": 1756828778639, "stop": 1756828778639}], "start": 1756828778608, "stop": 1756828778639}
