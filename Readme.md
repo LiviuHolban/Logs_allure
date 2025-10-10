@@ -27,4 +27,4 @@ or just
 
 # Screenshot directory with capture of logs and Allure system reports and development stages
 
-# Total time spent on this project is less that 8 hours.
+# Total time spent on this project is less that 24 hours.
